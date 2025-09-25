@@ -1,0 +1,14 @@
+# Build artifacts
+*.o
+*.out
+*.dSYM/
+*.exe
+
+# OS files
+.DS_Store
+
+# Binaries
+/hospital_sim
+
+# Generated docs
+PA1.txt
